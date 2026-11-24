@@ -1,0 +1,12 @@
+.env
+data/labeled/real*
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+.DS_Store
+.cache/
+*.db
+*.db-journal
+results/failures_real.csv

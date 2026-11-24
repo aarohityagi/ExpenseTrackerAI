@@ -1,0 +1,95 @@
+{
+  "char-ngram-standin": {
+    "threshold": null,
+    "chosen_on": "train",
+    "queries": 34,
+    "min_precision": 0.9,
+    "min_accepted": 5,
+    "grid": [
+      {
+        "t": 0.3,
+        "accepted": 9,
+        "correct": 2,
+        "precision": 0.2222222222222222
+      },
+      {
+        "t": 0.35,
+        "accepted": 2,
+        "correct": 2,
+        "precision": 1.0
+      },
+      {
+        "t": 0.4,
+        "accepted": 2,
+        "correct": 2,
+        "precision": 1.0
+      },
+      {
+        "t": 0.45,
+        "accepted": 2,
+        "correct": 2,
+        "precision": 1.0
+      },
+      {
+        "t": 0.5,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.55,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.6,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.65,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.7,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.75,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.8,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.9,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      {
+        "t": 0.95,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      }
+    ]
+  }
+}

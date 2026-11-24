@@ -1,0 +1,25 @@
+SYNTHETIC history with INJECTED anomalies: not real data, no real ground truth.
+seed 42: 700 debits over 365 days, 700 in scope for flagging
+injected 40 anomalies (30 inflated amount, 10 inflated at a new merchant), factor 3x to 10x
+settings: z=3 iqr_k=1.5 min_history=10 first_time_pct=95 week_factor=3 week_window=4 min_weeks=4
+
+category_outlier           TP=15  FP=1   FN=25  precision=0.938 recall=0.375
+new_merchant_high          TP=8   FP=3   FN=32  precision=0.727 recall=0.200
+per-transaction rules, any TP=20  FP=3   FN=20  precision=0.870 recall=0.500
+  found 12 of 30 'amount' anomalies (recall 0.400)
+  found 8 of 10 'new_merchant' anomalies (recall 0.800)
+  found 5 of 14 injected at 3x to 5x
+  found 4 of 10 injected at 5x to 8x
+  found 11 of 16 injected at 8x to 10x
+weekly_total (weeks)       TP=24  FP=27  FN=12  precision=0.471 recall=0.667   [36 weeks hold an injected anomaly, 51 weeks flagged]
+clean history, nothing injected: 7 transactions flagged of 700 in scope (1.0%), 40 weeks flagged
+
+weekly_total sensitivity to week_factor (a look at the trade-off, NOT used to pick the default):
+  week_factor=3            TP=24  FP=27  FN=12  precision=0.471 recall=0.667   clean history: 40 weeks flagged
+  week_factor=5            TP=14  FP=9   FN=22  precision=0.609 recall=0.389   clean history: 15 weeks flagged
+  week_factor=8            TP=12  FP=5   FN=24  precision=0.706 recall=0.333   clean history: 7 weeks flagged
+
+spread over seeds 0..9 (per-transaction rules, any): precision 0.640 to 0.947, recall 0.400 to 0.600, TP 16 to 24 of 40
+
+IsolationForest, per category on log amount, contamination = true injected share (it is told the answer's size, and sees future rows, so this is an optimistic comparison):
+isolation_forest           TP=19  FP=24  FN=21  precision=0.442 recall=0.475

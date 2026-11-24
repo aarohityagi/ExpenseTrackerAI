@@ -1,0 +1,301 @@
+id,message,bank,amount,txn_type,date,merchant,upi_ref,category,source,split
+syn-0001,Paid Rs.958.00 to AIRTEL from Paytm Balance on 22-01-2026. UPI Ref No: 500755918055. Check balance on Paytm app.,paytm,958.00,debit,2026-01-22,Airtel,500755918055,Bills,synthetic,train
+syn-0002,Rs 21557.00 debited from A/c XX2771 on 02-04-26 to VPA <UPI_PERSON> (UPI Ref 960420184902). -HDFC Bank,hdfc,21557.00,debit,2026-04-02,<UPI_PERSON>,960420184902,,synthetic,train
+syn-0003,"Dear Customer, A/C X9346 credited by Rs.87,707.00 on 09Apr26 transfer from TATA CONSULTANCY SERVICES Ref No 462488651216 -SBI",sbi,87707.00,credit,2026-04-09,TCS,462488651216,Income,synthetic,train
+syn-0004,Dear UPI user A/C X1727 debited by 278.1 on date 10Jun26 trf to Dominos. -SBI,sbi,278.10,debit,2026-06-10,Dominos,,Food,synthetic,test
+syn-0005,"You have paid Rs. 2,870.05 to MYNTRA*10171 via Paytm on 17-09-2026. Txn ID 831472807830",paytm,2870.05,debit,2026-09-17,Myntra,831472807830,Shopping,synthetic,correction
+syn-0006,"Rs 1,746.00 sent to tatapower@axisbank via Paytm UPI on 14-06-2026. Ref 587328413513.",paytm,1746.00,debit,2026-06-14,Tata Power,587328413513,Bills,synthetic,correction
+syn-0007,"You received ₹4,333.00 from <UPI_PERSON> on 07 Feb 2026. UPI transaction ID: 557222530916",gpay,4333.00,credit,2026-02-07,<UPI_PERSON>,557222530916,,synthetic,train
+syn-0008,"Received Rs 2,550.00 in your HDFC Bank A/c XX9270 on 10-03-2026 from VPA <UPI_PERSON> (UPI Ref 610248199023)",hdfc,2550.00,credit,2026-03-10,<UPI_PERSON>,610248199023,,synthetic,test
+syn-0009,"ICICI Bank Account XX340 credited:Rs. 76,787.00 on 06-Sep-26. Info NEFT-ZOHO CORPORATION PVT LTD-SALARY. Available Bal Rs. 1,47,391.99.",icici,76787.00,credit,2026-09-06,Zoho,,Income,synthetic,train
+syn-0010,Rs 499 debited from A/c XX7883 on 01-08-26 to VPA uber@okhdfcbank. -HDFC Bank,hdfc,499.00,debit,2026-08-01,Uber,,Transport,synthetic,test
+syn-0011,Dear UPI user A/C X8956 debited by 827.2 on date 07Oct26 trf to APOLLO PHARMACY*63518. -SBI,sbi,827.20,debit,2026-10-07,Apollo Pharmacy,,Health,synthetic,train
+syn-0012,"INR 522.10 debited A/c no. XX8564 21-07-26, 20:27:08 UPI/P2M/721017450744/NETFLIX SMS BLOCKUPI Cust ID to <PHONE>, if not you - Axis Bank",axis,522.10,debit,2026-07-21,Netflix,721017450744,Entertainment,synthetic,test
+syn-0013,Rs.436 debited from A/c XX1659 on 11-02-26 to VPA zepto@okaxis. -HDFC Bank,hdfc,436.00,debit,2026-02-11,Zepto,,Groceries,synthetic,test
+syn-0014,Dear UPI user A/C X2876 debited by 2300.0 on date 27Aug26 trf to TATA POWER Refno 382177053424. -SBI,sbi,2300.00,debit,2026-08-27,Tata Power,382177053424,Bills,synthetic,test
+syn-0015,Paid Rs 832.00 to 1mg from Paytm Balance on 05-05-2026. UPI Ref No: 864941841452. Check balance on Paytm app.,paytm,832.00,debit,2026-05-05,1mg,864941841452,Health,synthetic,train
+syn-0016,"INR 754.05 debited A/c no. XX5397 11-08-26, 14:27:52 UPI/P2M/903915386825/SWIGGY*65251 - Axis Bank",axis,754.05,debit,2026-08-11,Swiggy,903915386825,Food,synthetic,test
+syn-0017,Dear UPI user A/C X6576 debited by 11507.0 on date 15Jan26 trf to MAKEMYTRIP*32963. -SBI,sbi,11507.00,debit,2026-01-15,MakeMyTrip,,Travel,synthetic,test
+syn-0018,"Spent Rs 434 Axis Bank Card no. XX2524 12-10-26 14:50:01 IST at AIRTEL. Avl Limit Rs 2,15,085. -Axis Bank",axis,434.00,debit,2026-10-12,Airtel,,Bills,synthetic,test
+syn-0019,"₹20,001.99 paid to Cred on 21-08-2026. UPI Ref 436171026274",phonepe,20001.99,debit,2026-08-21,Cred,436171026274,Bills,synthetic,correction
+syn-0020,Rs.94.10 debited from A/c XX5952 on 25-05-2026 to VPA rapido@paytm (UPI Ref 211585443515). -HDFC Bank,hdfc,94.10,debit,2026-05-25,Rapido,211585443515,Transport,synthetic,correction
+syn-0021,₹607 paid to Zomato on 07-01-2026. UPI Ref 411703232379,phonepe,607.00,debit,2026-01-07,Zomato,411703232379,Food,synthetic,test
+syn-0022,Received Rs 4396.10 in your Paytm Wallet from <UPI_PERSON> on 08-05-2026.,paytm,4396.10,credit,2026-05-08,<UPI_PERSON>,,,synthetic,test
+syn-0023,Rs 824 debited from A/c X2229 on 19-04-26 trf to JIO Refno 826986119473 -SBI,sbi,824.00,debit,2026-04-19,Jio,826986119473,Bills,synthetic,train
+syn-0024,"Rs.73,576.50 credited to A/c XX3441 on 30-04-26 by NEFT from WIPRO LIMITED. Avl bal Rs.2,40,043.00. -HDFC Bank",hdfc,73576.50,credit,2026-04-30,Wipro,,Income,synthetic,train
+syn-0025,USD 2.98 spent on Card XX8078 at Netflix on 14-09-26. Equivalent INR 323.50. -HDFC Bank,hdfc,323.50,debit,2026-09-14,Netflix,,Entertainment,synthetic,test
+syn-0026,Rs 25647 debited from A/c X9056 on 23-09-26 trf to CRED Refno 588129516415 -SBI,sbi,25647.00,debit,2026-09-23,Cred,588129516415,Bills,synthetic,test
+syn-0027,"Received Rs 12,648.50 in your HDFC Bank A/c XX7622 on 19-01-2026 from VPA <UPI_PERSON> (UPI Ref 196442742929)",hdfc,12648.50,credit,2026-01-19,<UPI_PERSON>,196442742929,,synthetic,train
+syn-0028,"Received Rs.11,291.75 in your HDFC Bank A/c XX8941 on 15-04-2026 from VPA <UPI_PERSON> (UPI Ref 702442419256)",hdfc,11291.75,credit,2026-04-15,<UPI_PERSON>,702442419256,,synthetic,test
+syn-0029,"You paid ₹1,767.00 to AMAZON on 20 Mar 2026. UPI transaction ID: 420905367754. -Google Pay",gpay,1767.00,debit,2026-03-20,Amazon,420905367754,Shopping,synthetic,correction
+syn-0030,"Spent Rs 892 Axis Bank Card no. XX8935 02-01-26 04:28:34 IST at APOLLO PHARMACY. Avl Limit Rs 2,68,200. -Axis Bank",axis,892.00,debit,2026-01-02,Apollo Pharmacy,,Health,synthetic,train
+syn-0031,₹1326 paid to Zepto on 16-07-2026. UPI Ref 554302504239,phonepe,1326.00,debit,2026-07-16,Zepto,554302504239,Groceries,synthetic,correction
+syn-0032,"You have paid Rs. 1,244.75 to BLINKIT via Paytm on 22-08-2026. Txn ID 890339899896",paytm,1244.75,debit,2026-08-22,Blinkit,890339899896,Groceries,synthetic,correction
+syn-0033,"INR 2,444.05 debited A/c no. XX8110 19-01-26, 07:47:05 UPI/P2M/175666412237/Apollo Pharmacy - Axis Bank",axis,2444.05,debit,2026-01-19,Apollo Pharmacy,175666412237,Health,synthetic,train
+syn-0034,"Sent Rs.1,110.00 from Kotak Bank AC X3950 to zepto@paytm on 31-05-26.UPI Ref 509561481457.",kotak,1110.00,debit,2026-05-31,Zepto,509561481457,Groceries,synthetic,test
+syn-0035,Rs. 1532.05 debited from ICICI Bank Acct XX175 on 11-May-26; TATA POWER credited. UPI:111453993673.,icici,1532.05,debit,2026-05-11,Tata Power,111453993673,Bills,synthetic,test
+syn-0036,"INR 1,726.00 debited A/c no. XX7484 24-02-26, 22:18:01 UPI/P2M/517630618448/MAHANAGAR GAS*91480 - Axis Bank",axis,1726.00,debit,2026-02-24,Mahanagar Gas,517630618448,Bills,synthetic,train
+syn-0037,"Paid ₹1,154.50 to 1MG*38512 via PhonePe on 08-04-2026",phonepe,1154.50,debit,2026-04-08,1mg,,Health,synthetic,test
+syn-0038,"INR 84,870.25 credited A/c no. XX8894 09-03-26 NEFT/INFOSYS LTD/SALARY -Axis Bank",axis,84870.25,credit,2026-03-09,Infosys,,Income,synthetic,train
+syn-0039,You paid ₹1031.05 to ZEPTO on 07 Jul 2026. UPI transaction ID: 967971241676. -Google Pay,gpay,1031.05,debit,2026-07-07,Zepto,967971241676,Groceries,synthetic,test
+syn-0040,INR 8776.10 credited to A/c no. XX3290 on 24-04-26 UPI/P2A/171501122551/<UPI_PERSON> -Axis Bank,axis,8776.10,credit,2026-04-24,<UPI_PERSON>,171501122551,,synthetic,train
+syn-0041,Received Rs 7551.50 in your Paytm Wallet from <UPI_PERSON> on 28-10-2026.,paytm,7551.50,credit,2026-10-28,<UPI_PERSON>,,,synthetic,test
+syn-0042,Rs 297 debited from A/c XX8450 on 03-07-26 to VPA zepto@ybl. -HDFC Bank,hdfc,297.00,debit,2026-07-03,Zepto,,Groceries,synthetic,train
+syn-0043,Dear UPI user A/C X1046 debited by 745.0 on date 17Apr26 trf to Zomato. -SBI,sbi,745.00,debit,2026-04-17,Zomato,,Food,synthetic,test
+syn-0044,"Dear Customer, A/C X9619 credited by Rs.61,530.50 on 15Jun26 transfer from INFOSYS LTD Ref No 289046340270 -SBI",sbi,61530.50,credit,2026-06-15,Infosys,289046340270,Income,synthetic,train
+syn-0045,Received Rs 13345.05 in your HDFC Bank A/c XX9032 on 23-08-2026 from VPA <UPI_PERSON> (UPI Ref 164558300421),hdfc,13345.05,credit,2026-08-23,<UPI_PERSON>,164558300421,,synthetic,correction
+syn-0046,Dear UPI user A/C X4522 debited by 312.1 on date 21Aug26 trf to BLUE TOKAI COFFEE. -SBI,sbi,312.10,debit,2026-08-21,Blue Tokai Coffee,,Food,synthetic,train
+syn-0047,"Received Rs.6,496.50 in your HDFC Bank A/c XX7105 on 31-08-26 from VPA <UPI_PERSON> (UPI Ref 199072583186)",hdfc,6496.50,credit,2026-08-31,<UPI_PERSON>,199072583186,,synthetic,train
+syn-0048,"Dear Customer, A/C X3535 credited by Rs.88,199.05 on 28May26 transfer from INFOSYS LTD Ref No 441881158100 -SBI",sbi,88199.05,credit,2026-05-28,Infosys,441881158100,Income,synthetic,test
+syn-0049,Paid Rs 746 to Dominos from Paytm Balance on 13-10-2026. UPI Ref No: 765832690225. Check balance on Paytm app.,paytm,746.00,debit,2026-10-13,Dominos,765832690225,Food,synthetic,correction
+syn-0050,ICICI Bank Acct XX895 debited for Rs 264.99 on 03-Aug-26; JIO*10120 credited. UPI:475610548583. SMS BLOCK 123 to <PHONE>.,icici,264.99,debit,2026-08-03,Jio,475610548583,Bills,synthetic,correction
+syn-0051,Rs 211.05 debited from ICICI Bank Acct XX390 on 15-Aug-26; OLA credited. UPI:398131649043.,icici,211.05,debit,2026-08-15,Ola,398131649043,Transport,synthetic,correction
+syn-0052,Dear UPI user A/C X3116 debited by 16267.0 on date 29May26 trf to CROMA Refno 230258293666. -SBI,sbi,16267.00,debit,2026-05-29,Croma,230258293666,Shopping,synthetic,test
+syn-0053,"Dear Customer, A/C X7843 credited by Rs.1,75,176.00 on 24Aug26 transfer from INFOSYS LTD Ref No 185560741164 -SBI",sbi,175176.00,credit,2026-08-24,Infosys,185560741164,Income,synthetic,correction
+syn-0054,Auto-debit of Rs.428.00 for JIO*91388 processed on 29-10-26 from A/c ending 4630. Ensure sufficient balance.,hdfc,428.00,debit,2026-10-29,Jio,,Bills,synthetic,train
+syn-0055,Paid Rs.1685.05 to DMART from Paytm Balance on 22-02-2026. UPI Ref No: 379801847378. Check balance on Paytm app.,paytm,1685.05,debit,2026-02-22,DMart,379801847378,Groceries,synthetic,test
+syn-0056,"INR 1,36,359.10 credited A/c no. XX5500 11-06-26 NEFT/ACME TECHNOLOGIES PVT LTD/SALARY -Axis Bank",axis,136359.10,credit,2026-06-11,Acme Tech,,Income,synthetic,train
+syn-0057,"Update: INR 986.00 debited from HDFC Bank A/c XX6267 on 17-09-2026 at ZEPTO. Avl bal INR 49,341.10",hdfc,986.00,debit,2026-09-17,Zepto,,Groceries,synthetic,train
+syn-0058,You have paid Rs. 533.00 to Dominos via Paytm on 13-08-2026. Txn ID 585292589726,paytm,533.00,debit,2026-08-13,Dominos,585292589726,Food,synthetic,train
+syn-0059,"Update: INR 559.05 debited from HDFC Bank A/c XX3317 on 10-05-2026 at BookMyShow. Avl bal INR 2,04,670.50",hdfc,559.05,debit,2026-05-10,BookMyShow,,Entertainment,synthetic,train
+syn-0060,Rs. 2955 debited from ICICI Bank Acct XX284 on 27-Sep-26; TATA POWER credited. UPI:809070981276.,icici,2955.00,debit,2026-09-27,Tata Power,809070981276,Bills,synthetic,correction
+syn-0061,Txn of INR 391.99 done on Yes Bank card ending 3712 at UBER on 22-06-26.,yes,391.99,debit,2026-06-22,Uber,,Transport,synthetic,train
+syn-0062,Paid Rs 404.00 to Zepto from Paytm Balance on 10-04-2026. UPI Ref No: 844609207085. Check balance on Paytm app.,paytm,404.00,debit,2026-04-10,Zepto,844609207085,Groceries,synthetic,train
+syn-0063,INR 13011.99 credited to A/c no. XX8167 on 12-02-26 UPI/P2A/279371220970/<UPI_PERSON> -Axis Bank,axis,13011.99,credit,2026-02-12,<UPI_PERSON>,279371220970,,synthetic,test
+syn-0064,Received Rs 5491 in your Paytm Wallet from <UPI_PERSON> on 25-04-2026.,paytm,5491.00,credit,2026-04-25,<UPI_PERSON>,,,synthetic,train
+syn-0065,You paid ₹419.00 to ZEPTO on 28 Sep 2026. UPI transaction ID: 222076949651. -Google Pay,gpay,419.00,debit,2026-09-28,Zepto,222076949651,Groceries,synthetic,correction
+syn-0066,"Received ₹13,160.50 from <UPI_PERSON> on 30-06-2026. UPI Ref 728098440767. -PhonePe",phonepe,13160.50,credit,2026-06-30,<UPI_PERSON>,728098440767,,synthetic,test
+syn-0067,Dear UPI user A/C X9945 debited by 52795.5 on date 04Feb26 trf to CROMA*6706. -SBI,sbi,52795.50,debit,2026-02-04,Croma,,Shopping,synthetic,train
+syn-0068,Rs.4022.75 debited from A/c XX9444 on 14-04-26 to VPA bajajfinance@okhdfcbank. -HDFC Bank,hdfc,4022.75,debit,2026-04-14,Bajaj Finance,,Bills,synthetic,test
+syn-0069,"Dear Customer, your A/c X9151 has been credited with Rs.16824.50 on 08-07-26 received via UPI from <UPI_PERSON> Ref 917761866683 -SBI",sbi,16824.50,credit,2026-07-08,<UPI_PERSON>,917761866683,,synthetic,correction
+syn-0070,"Dear Customer, A/C X7981 credited by Rs.98,143.00 on 14Jun26 transfer from ZOHO CORPORATION PVT LTD Ref No 186340000596 -SBI",sbi,98143.00,credit,2026-06-14,Zoho,186340000596,Income,synthetic,test
+syn-0071,Dear UPI user A/C X8179 debited by 268.0 on date 27Jul26 trf to Netflix. -SBI,sbi,268.00,debit,2026-07-27,Netflix,,Entertainment,synthetic,train
+syn-0072,"Auto-debit of Rs.3,111.50 for TATA POWER*75349 processed on 09-02-26 from A/c ending 5089. Ensure sufficient balance.",hdfc,3111.50,debit,2026-02-09,Tata Power,,Bills,synthetic,train
+syn-0073,You received ₹5222 from <UPI_PERSON> on 13 Apr 2026. UPI transaction ID: 246555611783,gpay,5222.00,credit,2026-04-13,<UPI_PERSON>,246555611783,,synthetic,train
+syn-0074,"Dear Customer, your A/c X1430 has been credited with Rs.17,643.00 on 18-09-26 received via UPI from <UPI_PERSON> Ref 234107096586 -SBI",sbi,17643.00,credit,2026-09-18,<UPI_PERSON>,234107096586,,synthetic,train
+syn-0075,Paid Rs.2044.75 to TATA POWER from Paytm Balance on 29-07-2026. UPI Ref No: 734896408292. Check balance on Paytm app.,paytm,2044.75,debit,2026-07-29,Tata Power,734896408292,Bills,synthetic,train
+syn-0076,ICICI Bank Acct XX966 debited for Rs 147.99 on 26-Mar-26; SPOTIFY credited.,icici,147.99,debit,2026-03-26,Spotify,,Entertainment,synthetic,test
+syn-0077,You paid INR 389 to Uber on 25 Oct 2026.,gpay,389.00,debit,2026-10-25,Uber,,Transport,synthetic,correction
+syn-0078,"INR 693.05 spent using ICICI Bank Card XX8609 on 21-Aug-26 on Blinkit. Avl Limit: INR 2,14,909.50.",icici,693.05,debit,2026-08-21,Blinkit,,Groceries,synthetic,train
+syn-0079,"Dear Customer, A/C X3308 credited by Rs.61,386.50 on 24Feb26 transfer from WIPRO LIMITED Ref No 363363597372 -SBI",sbi,61386.50,credit,2026-02-24,Wipro,363363597372,Income,synthetic,train
+syn-0080,"Your A/c no. XXXXXXX2475 is debited by Rs.3,498.50 on 13-09-26 -Transferred to IRCTC. Ref No 666918371818",sbi,3498.50,debit,2026-09-13,IRCTC,666918371818,Travel,synthetic,train
+syn-0081,"INR 9,139.05 credited to A/c no. XX7606 on 02-10-26 UPI/P2A/572908099011/<UPI_PERSON> -Axis Bank",axis,9139.05,credit,2026-10-02,<UPI_PERSON>,572908099011,,synthetic,train
+syn-0082,"Your A/c no. XXXXXXX3363 is debited by Rs.2,410.99 on 02-03-26 -Transferred to Myntra. Ref No 529911973419",sbi,2410.99,debit,2026-03-02,Myntra,529911973419,Shopping,synthetic,correction
+syn-0083,"Spent Rs 764 Axis Bank Card no. XX5902 18-03-26 05:25:39 IST at ZOMATO. Avl Limit Rs 2,74,279. -Axis Bank",axis,764.00,debit,2026-03-18,Zomato,,Food,synthetic,train
+syn-0084,You paid Rs.7204 to Bajaj Finance on 26 Oct 2026.,gpay,7204.00,debit,2026-10-26,Bajaj Finance,,Bills,synthetic,test
+syn-0085,ICICI Bank Acct XX582 debited for Rs 248.75 on 19-Mar-26; UBER credited.,icici,248.75,debit,2026-03-19,Uber,,Transport,synthetic,test
+syn-0086,Dear UPI user A/C X5890 debited by 49017.7 on date 07Oct26 trf to CRED*69875. -SBI,sbi,49017.70,debit,2026-10-07,Cred,,Bills,synthetic,train
+syn-0087,"Txn of Rs 9,326.50 done on Yes Bank card ending 3399 at BAJAJ FINANCE*42555 on 21-10-26.",yes,9326.50,debit,2026-10-21,Bajaj Finance,,Bills,synthetic,correction
+syn-0088,"INR 1,480.99 debited A/c no. XX9700 20-05-26, 01:42:57 UPI/P2M/216553699857/MYNTRA*86979 SMS BLOCKUPI Cust ID to <PHONE>, if not you - Axis Bank",axis,1480.99,debit,2026-05-20,Myntra,216553699857,Shopping,synthetic,correction
+syn-0089,Received Rs.853.99 in your HDFC Bank A/c XX1969 on 01-09-2026 from VPA <UPI_PERSON> (UPI Ref 815015196897),hdfc,853.99,credit,2026-09-01,<UPI_PERSON>,815015196897,,synthetic,correction
+syn-0090,Rs 1948.00 debited from A/c XX2758 on 06-04-26 to VPA 1mg@axisbank. -HDFC Bank,hdfc,1948.00,debit,2026-04-06,1mg,,Health,synthetic,correction
+syn-0091,Rs.6742.75 credited to A/c XX7643 on 08-01-26 by VPA <UPI_PERSON> (UPI Ref 472530937217). -HDFC Bank,hdfc,6742.75,credit,2026-01-08,<UPI_PERSON>,472530937217,,synthetic,train
+syn-0092,"INR 1,04,524.00 credited A/c no. XX1187 16-07-26 NEFT/TATA CONSULTANCY SERVICES/SALARY -Axis Bank",axis,104524.00,credit,2026-07-16,TCS,,Income,synthetic,correction
+syn-0093,"₹11,544.05 paid to CRED on 02-03-2026. UPI Ref 426162546437",phonepe,11544.05,debit,2026-03-02,Cred,426162546437,Bills,synthetic,train
+syn-0094,"ICICI Bank Account XX948 credited:Rs. 1,51,792.05 on 17-Aug-26. Info NEFT-ACME TECHNOLOGIES PVT LTD-SALARY. Available Bal Rs. 44,923.99.",icici,151792.05,credit,2026-08-17,Acme Tech,,Income,synthetic,test
+syn-0095,Sent Rs.157.00 From HDFC Bank A/C *8484 To Ola On 19/09/26 Ref 990971563851 Not You? SMS BLOCK UPI to <PHONE>,hdfc,157.00,debit,2026-09-19,Ola,990971563851,Transport,synthetic,train
+syn-0096,Rs. 457 debited from ICICI Bank Acct XX170 on 07-Feb-26; NETFLIX credited. UPI:564050986189.,icici,457.00,debit,2026-02-07,Netflix,564050986189,Entertainment,synthetic,train
+syn-0097,Txn of Rs 153.25 done on Yes Bank card ending 9664 at SPOTIFY*50081 on 04-10-26.,yes,153.25,debit,2026-10-04,Spotify,,Entertainment,synthetic,test
+syn-0098,"INR 4,748.00 debited A/c no. XX7868 27-06-26, 01:51:42 UPI/P2M/401313951964/AMAZON*89276 - Axis Bank",axis,4748.00,debit,2026-06-27,Amazon,401313951964,Shopping,synthetic,train
+syn-0099,Sent Rs.531.00 from Kotak Bank AC X6253 to zepto@okhdfcbank on 29-01-26.UPI Ref 650357691607.,kotak,531.00,debit,2026-01-29,Zepto,650357691607,Groceries,synthetic,correction
+syn-0100,You paid ₹1796.10 to BigBasket on 07 Aug 2026. UPI transaction ID: 643553239733. -Google Pay,gpay,1796.10,debit,2026-08-07,BigBasket,643553239733,Groceries,synthetic,train
+syn-0101,Rs.6338.00 debited from A/c XX6411 on 15-10-2026 to VPA <UPI_PERSON> (UPI Ref 711674243693). -HDFC Bank,hdfc,6338.00,debit,2026-10-15,<UPI_PERSON>,711674243693,,synthetic,train
+syn-0102,You have paid Rs. 728.10 to AIRTEL via Paytm on 07-04-2026. Txn ID 936679603505,paytm,728.10,debit,2026-04-07,Airtel,936679603505,Bills,synthetic,test
+syn-0103,Rs 301.00 sent to netflix@paytm via Paytm UPI on 25-05-2026. Ref 612736037960.,paytm,301.00,debit,2026-05-25,Netflix,612736037960,Entertainment,synthetic,test
+syn-0104,"INR 95.00 debited A/c no. XX4768 16-03-26, 04:12:21 UPI/P2M/383537505481/Spotify - Axis Bank",axis,95.00,debit,2026-03-16,Spotify,383537505481,Entertainment,synthetic,correction
+syn-0105,"Dear Customer, A/C X9000 credited by Rs.2,13,170.05 on 28Mar26 transfer from WIPRO LIMITED Ref No 975025593858 -SBI",sbi,213170.05,credit,2026-03-28,Wipro,975025593858,Income,synthetic,train
+syn-0106,Paid Rs.4036 to DMART from Paytm Balance on 31-07-2026. UPI Ref No: 356111913411. Check balance on Paytm app.,paytm,4036.00,debit,2026-07-31,DMart,356111913411,Groceries,synthetic,correction
+syn-0107,"Rs.1,264.99 credited to A/c XX9591 on 27-05-26 by VPA <UPI_PERSON> (UPI Ref 649829440782). -HDFC Bank",hdfc,1264.99,credit,2026-05-27,<UPI_PERSON>,649829440782,,synthetic,correction
+syn-0108,"ICICI Bank Account XX182 credited:Rs. 1,58,867.00 on 24-Aug-26. Info NEFT-WIPRO LIMITED-SALARY. Available Bal Rs. 1,97,586.25.",icici,158867.00,credit,2026-08-24,Wipro,,Income,synthetic,correction
+syn-0109,"INR 241.25 spent using ICICI Bank Card XX8790 on 18-Feb-26 on ZOMATO. Avl Limit: INR 1,75,681.10.",icici,241.25,debit,2026-02-18,Zomato,,Food,synthetic,correction
+syn-0110,"USD 39.02 spent on Card XX3292 at Myntra on 25-03-26. Equivalent INR 2,723.25. -HDFC Bank",hdfc,2723.25,debit,2026-03-25,Myntra,,Shopping,synthetic,test
+syn-0111,"You received ₹6,878.10 from <UPI_PERSON> on 16 Jan 2026. UPI transaction ID: 399076280763",gpay,6878.10,credit,2026-01-16,<UPI_PERSON>,399076280763,,synthetic,train
+syn-0112,"Dear Customer, A/C X2499 credited by Rs.1,59,563.00 on 20Mar26 transfer from INFOSYS LTD Ref No 883316135403 -SBI",sbi,159563.00,credit,2026-03-20,Infosys,883316135403,Income,synthetic,train
+syn-0113,"INR 492.99 debited A/c no. XX6315 28-07-2026, 17:05:38 UPI/P2M/126213443527/DOMINOS SMS BLOCKUPI Cust ID to <PHONE>, if not you - Axis Bank",axis,492.99,debit,2026-07-28,Dominos,126213443527,Food,synthetic,correction
+syn-0114,"Update: INR 398.00 debited from HDFC Bank A/c XX7899 on 04-06-2026 at NETFLIX. Avl bal INR 74,792.50",hdfc,398.00,debit,2026-06-04,Netflix,,Entertainment,synthetic,train
+syn-0115,You paid INR 1635 to IRCTC*78831 on 04 Jan 2026.,gpay,1635.00,debit,2026-01-04,IRCTC,,Travel,synthetic,test
+syn-0116,You received ₹6215 from <UPI_PERSON> on 05 May 2026. UPI transaction ID: 513716531159,gpay,6215.00,credit,2026-05-05,<UPI_PERSON>,513716531159,,synthetic,test
+syn-0117,"Dear Customer, your A/c X7932 has been credited with Rs.15,833.00 on 13-09-26 received via UPI from <UPI_PERSON> Ref 796382471712 -SBI",sbi,15833.00,credit,2026-09-13,<UPI_PERSON>,796382471712,,synthetic,correction
+syn-0118,Paid Rs.485.50 to JIO*71040 from Paytm Balance on 13-02-2026. UPI Ref No: 942283328121. Check balance on Paytm app.,paytm,485.50,debit,2026-02-13,Jio,942283328121,Bills,synthetic,test
+syn-0119,"INR 57,751.00 credited A/c no. XX9199 19-09-26 NEFT/WIPRO LIMITED/SALARY -Axis Bank",axis,57751.00,credit,2026-09-19,Wipro,,Income,synthetic,test
+syn-0120,"Rs.1,67,346.00 credited to A/c XX8178 on 25-06-26 by NEFT from INFOSYS LTD. Avl bal Rs.1,84,624.50. -HDFC Bank",hdfc,167346.00,credit,2026-06-25,Infosys,,Income,synthetic,test
+syn-0121,Paid ₹483.00 to Swiggy on 31-03-2026. Txn ID T2603310755700880194987. UPI Ref 274169128511. -PhonePe,phonepe,483.00,debit,2026-03-31,Swiggy,274169128511,Food,synthetic,test
+syn-0122,"INR 326.00 debited A/c no. XX2867 02-02-26, 10:12:29 UPI/P2M/214148840081/SWIGGY - Axis Bank",axis,326.00,debit,2026-02-02,Swiggy,214148840081,Food,synthetic,correction
+syn-0123,Received ₹7035 from <UPI_PERSON> on 30-03-2026. UPI Ref 842229354111. -PhonePe,phonepe,7035.00,credit,2026-03-30,<UPI_PERSON>,842229354111,,synthetic,correction
+syn-0124,"INR 2317.25 debited A/c no. XX6154 03-10-26, 09:08:11 UPI/P2M/293273096911/DMART*55819 - Axis Bank",axis,2317.25,debit,2026-10-03,DMart,293273096911,Groceries,synthetic,train
+syn-0125,"Rs 1,507.99 debited from A/c XX1505 on 09-09-2026 to VPA blinkit@okhdfcbank (UPI Ref 879174199684). -HDFC Bank",hdfc,1507.99,debit,2026-09-09,Blinkit,879174199684,Groceries,synthetic,train
+syn-0126,Rs 315 debited from A/c X4580 on 28-02-26 trf to OLA*75140 Refno 951554098697 -SBI,sbi,315.00,debit,2026-02-28,Ola,951554098697,Transport,synthetic,train
+syn-0127,"Rs 3,445.00 debited from A/c XX4385 on 02-05-2026 to VPA amazon@axisbank (UPI Ref 989959650135). -HDFC Bank",hdfc,3445.00,debit,2026-05-02,Amazon,989959650135,Shopping,synthetic,train
+syn-0128,Aapke A/c XX3078 se Rs.1702 kate gaye on 18-02-26 TATA POWER ko. Ref 966510056283 -HDFC Bank,hdfc,1702.00,debit,2026-02-18,Tata Power,966510056283,Bills,synthetic,train
+syn-0129,You received ₹11385 from <UPI_PERSON> on 08 Feb 2026. UPI transaction ID: 974599771604,gpay,11385.00,credit,2026-02-08,<UPI_PERSON>,974599771604,,synthetic,test
+syn-0130,"Paid ₹1,432.50 to APOLLO PHARMACY via PhonePe on 23-07-2026",phonepe,1432.50,debit,2026-07-23,Apollo Pharmacy,,Health,synthetic,test
+syn-0131,"Dear Customer, your A/c X6905 has been credited with Rs.8319.00 on 09-03-26 received via UPI from <UPI_PERSON> Ref 816753366914 -SBI",sbi,8319.00,credit,2026-03-09,<UPI_PERSON>,816753366914,,synthetic,correction
+syn-0132,Sent Rs.456.00 From HDFC Bank A/C *1152 To ZOMATO*82999 On 20/04/26 Ref 183652247871 Not You? SMS BLOCK UPI to <PHONE>,hdfc,456.00,debit,2026-04-20,Zomato,183652247871,Food,synthetic,train
+syn-0133,You received ₹3384 from <UPI_PERSON> on 10 Jun 2026. UPI transaction ID: 251609147228,gpay,3384.00,credit,2026-06-10,<UPI_PERSON>,251609147228,,synthetic,correction
+syn-0134,"Auto-debit of Rs.1,299.00 for Mahanagar Gas processed on 15-08-26 from A/c ending 7291. Ensure sufficient balance.",hdfc,1299.00,debit,2026-08-15,Mahanagar Gas,,Bills,synthetic,train
+syn-0135,"Received Rs.14,508.00 in your HDFC Bank A/c XX4921 on 23-09-2026 from VPA <UPI_PERSON> (UPI Ref 660952479545)",hdfc,14508.00,credit,2026-09-23,<UPI_PERSON>,660952479545,,synthetic,test
+syn-0136,"Dear Customer, Rs 16674.10 has been received in your ICICI Bank Acct XX114 on 07-10-26 from <UPI_PERSON>. UPI Ref 291911774790",icici,16674.10,credit,2026-10-07,<UPI_PERSON>,291911774790,,synthetic,train
+syn-0137,Sent Rs.1876.25 From HDFC Bank A/C *9377 To DMart On 02/10/26 Ref 776619077649 Not You? SMS BLOCK UPI to <PHONE>,hdfc,1876.25,debit,2026-10-02,DMart,776619077649,Groceries,synthetic,train
+syn-0138,"Paid ₹32,809.00 to CROMA on 14-02-2026. Txn ID T2602140719013397905703. UPI Ref 580712615820. -PhonePe",phonepe,32809.00,debit,2026-02-14,Croma,580712615820,Shopping,synthetic,train
+syn-0139,Received ₹4609 from <UPI_PERSON> on 02-03-2026. UPI Ref 465198304316. -PhonePe,phonepe,4609.00,credit,2026-03-02,<UPI_PERSON>,465198304316,,synthetic,correction
+syn-0140,Rs.17743.05 credited to A/c XX7274 on 18-09-26 by VPA <UPI_PERSON> (UPI Ref 147255671923). -HDFC Bank,hdfc,17743.05,credit,2026-09-18,<UPI_PERSON>,147255671923,,synthetic,train
+syn-0141,"Dear Customer, Rs 5949.00 has been received in your ICICI Bank Acct XX576 on 15-09-26 from <UPI_PERSON>. UPI Ref 293499753476",icici,5949.00,credit,2026-09-15,<UPI_PERSON>,293499753476,,synthetic,test
+syn-0142,"INR 643.50 debited A/c no. XX7718 08-07-26, 04:00:59 UPI/P2M/953721873297/AIRTEL*2044 - Axis Bank",axis,643.50,debit,2026-07-08,Airtel,953721873297,Bills,synthetic,train
+syn-0143,"Dear Customer, A/C X2524 credited by Rs.1,51,190.25 on 16Apr26 transfer from WIPRO LIMITED Ref No 560584422688 -SBI",sbi,151190.25,credit,2026-04-16,Wipro,560584422688,Income,synthetic,train
+syn-0144,"You received ₹9,306.05 from <UPI_PERSON> on 31 Oct 2026. UPI transaction ID: 166863280923",gpay,9306.05,credit,2026-10-31,<UPI_PERSON>,166863280923,,synthetic,train
+syn-0145,"ICICI Bank Account XX223 credited:Rs. 73,821.00 on 25-Feb-26. Info NEFT-ZOHO CORPORATION PVT LTD-SALARY. Available Bal Rs. 73,361.10.",icici,73821.00,credit,2026-02-25,Zoho,,Income,synthetic,train
+syn-0146,Dear UPI user A/C X5896 debited by 15976.5 on date 17Jun26 trf to MAKEMYTRIP. -SBI,sbi,15976.50,debit,2026-06-17,MakeMyTrip,,Travel,synthetic,test
+syn-0147,"INR 455.00 debited A/c no. XX7098 01-02-26, 06:52:25 UPI/P2M/958264913916/AIRTEL - Axis Bank",axis,455.00,debit,2026-02-01,Airtel,958264913916,Bills,synthetic,test
+syn-0148,You have paid Rs. 579.00 to SWIGGY via Paytm on 22-01-2026. Txn ID 610853205564,paytm,579.00,debit,2026-01-22,Swiggy,610853205564,Food,synthetic,train
+syn-0149,Dear UPI user A/C X2437 debited by 1673.0 on date 06May26 trf to MYNTRA Refno 424902586755. -SBI,sbi,1673.00,debit,2026-05-06,Myntra,424902586755,Shopping,synthetic,train
+syn-0150,"Dear Customer, your A/c X5602 has been credited with Rs.6,925.10 on 18-07-26 received via UPI from <UPI_PERSON> Ref 298730008062 -SBI",sbi,6925.10,credit,2026-07-18,<UPI_PERSON>,298730008062,,synthetic,train
+syn-0151,Txn of INR 209.00 done on Yes Bank card ending 6878 at OLA on 18-07-26.,yes,209.00,debit,2026-07-18,Ola,,Transport,synthetic,train
+syn-0152,Paid Rs.484.00 to JIO from Paytm Balance on 16-02-2026. UPI Ref No: 353644310111. Check balance on Paytm app.,paytm,484.00,debit,2026-02-16,Jio,353644310111,Bills,synthetic,train
+syn-0153,"ICICI Bank Account XX700 credited:Rs. 39,895.10 on 27-Sep-26. Info NEFT-WIPRO LIMITED-SALARY. Available Bal Rs. 76,266.00.",icici,39895.10,credit,2026-09-27,Wipro,,Income,synthetic,train
+syn-0154,"INR 242.99 debited A/c no. XX3086 29-10-2026, 23:44:18 UPI/P2M/292476615352/NETFLIX*84789 SMS BLOCKUPI Cust ID to <PHONE>, if not you - Axis Bank",axis,242.99,debit,2026-10-29,Netflix,292476615352,Entertainment,synthetic,correction
+syn-0155,"Rs.18,729.10 credited to A/c XX3750 on 17-10-26 by VPA <UPI_PERSON> (UPI Ref 256749921269). -HDFC Bank",hdfc,18729.10,credit,2026-10-17,<UPI_PERSON>,256749921269,,synthetic,train
+syn-0156,Dear UPI user A/C X3725 debited by 415.0 on date 25Feb26 trf to ZEPTO. -SBI,sbi,415.00,debit,2026-02-25,Zepto,,Groceries,synthetic,test
+syn-0157,Rs 362 debited from A/c X7151 on 31-05-26 trf to DOMINOS*76766 Refno 447978585341 -SBI,sbi,362.00,debit,2026-05-31,Dominos,447978585341,Food,synthetic,test
+syn-0158,"Spent Rs 7111 Axis Bank Card no. XX9849 11-08-26 06:12:26 IST at FLIPKART*93340. Avl Limit Rs 88,506. -Axis Bank",axis,7111.00,debit,2026-08-11,Flipkart,,Shopping,synthetic,correction
+syn-0159,Dear UPI user A/C X3798 debited by 292.5 on date 14Feb26 trf to ZOMATO*75943. -SBI,sbi,292.50,debit,2026-02-14,Zomato,,Food,synthetic,train
+syn-0160,Dear UPI user A/C X8204 debited by 1749.9 on date 09Jul26 trf to AMAZON*62727. -SBI,sbi,1749.90,debit,2026-07-09,Amazon,,Shopping,synthetic,test
+syn-0161,Sent Rs.582.25 From HDFC Bank A/C *8803 To UBER On 01/02/26 Ref 528812958649 Not You? SMS BLOCK UPI to <PHONE>,hdfc,582.25,debit,2026-02-01,Uber,528812958649,Transport,synthetic,test
+syn-0162,"INR 59,897.75 credited A/c no. XX8133 19-04-26 NEFT/ACME TECHNOLOGIES PVT LTD/SALARY -Axis Bank",axis,59897.75,credit,2026-04-19,Acme Tech,,Income,synthetic,test
+syn-0163,Dear UPI user A/C X2641 debited by 3757.9 on date 24Sep26 trf to FLIPKART. -SBI,sbi,3757.90,debit,2026-09-24,Flipkart,,Shopping,synthetic,train
+syn-0164,You paid Rs.962.75 to Apollo Pharmacy on 30 Mar 2026.,gpay,962.75,debit,2026-03-30,Apollo Pharmacy,,Health,synthetic,test
+syn-0165,"You paid ₹1,041.50 to Practo on 09 Sep 2026. UPI transaction ID: 868190268997. -Google Pay",gpay,1041.50,debit,2026-09-09,Practo,868190268997,Health,synthetic,train
+syn-0166,Sent Rs.177.99 From HDFC Bank A/C *3222 To RAPIDO*28707 On 21/09/26 Ref 275198117209 Not You? SMS BLOCK UPI to <PHONE>,hdfc,177.99,debit,2026-09-21,Rapido,275198117209,Transport,synthetic,train
+syn-0167,Your A/c no. XXXXXXX1500 is debited by Rs.570.75 on 12-04-26 -Transferred to PRACTO. Ref No 504903650217,sbi,570.75,debit,2026-04-12,Practo,504903650217,Health,synthetic,train
+syn-0168,Rs 899 sent to apollopharmacy@hdfcbank via Paytm UPI on 26-05-2026. Ref 521024693954.,paytm,899.00,debit,2026-05-26,Apollo Pharmacy,521024693954,Health,synthetic,correction
+syn-0169,Dear UPI user A/C X6713 debited by 2016.0 on date 05Jan26 trf to DMART. -SBI,sbi,2016.00,debit,2026-01-05,DMart,,Groceries,synthetic,test
+syn-0170,"Rs.33,625.05 credited to A/c XX6327 on 25-05-26 by NEFT from ACME TECHNOLOGIES PVT LTD. Avl bal Rs.1,98,204.99. -HDFC Bank",hdfc,33625.05,credit,2026-05-25,Acme Tech,,Income,synthetic,correction
+syn-0171,Auto-debit of Rs.758.10 for JIO processed on 13-06-26 from A/c ending 7857. Ensure sufficient balance.,hdfc,758.10,debit,2026-06-13,Jio,,Bills,synthetic,correction
+syn-0172,"INR 9,336.00 credited to A/c no. XX3999 on 31-05-26 UPI/P2A/615815277495/<UPI_PERSON> -Axis Bank",axis,9336.00,credit,2026-05-31,<UPI_PERSON>,615815277495,,synthetic,train
+syn-0173,"INR 294.10 spent using ICICI Bank Card XX7253 on 02-Mar-26 on Netflix. Avl Limit: INR 1,56,167.75.",icici,294.10,debit,2026-03-02,Netflix,,Entertainment,synthetic,train
+syn-0174,Received ₹4272 from <UPI_PERSON> on 07-09-2026. UPI Ref 792918367239. -PhonePe,phonepe,4272.00,credit,2026-09-07,<UPI_PERSON>,792918367239,,synthetic,train
+syn-0175,₹868.25 paid to BLINKIT on 16-07-2026. UPI Ref 138674759483,phonepe,868.25,debit,2026-07-16,Blinkit,138674759483,Groceries,synthetic,train
+syn-0176,Dear UPI user A/C X9587 debited by 773.9 on date 03Feb26 trf to IRCTC Refno 150783022571. -SBI,sbi,773.90,debit,2026-02-03,IRCTC,150783022571,Travel,synthetic,train
+syn-0177,"Received Rs.1,593.00 in your HDFC Bank A/c XX1612 on 12-01-26 from VPA <UPI_PERSON> (UPI Ref 656583492617)",hdfc,1593.00,credit,2026-01-12,<UPI_PERSON>,656583492617,,synthetic,correction
+syn-0178,"ICICI Bank Account XX818 credited:Rs. 1,32,994.05 on 01-Mar-26. Info NEFT-ACME TECHNOLOGIES PVT LTD-SALARY. Available Bal Rs. 12,350.00.",icici,132994.05,credit,2026-03-01,Acme Tech,,Income,synthetic,correction
+syn-0179,"ICICI Bank Account XX609 credited:Rs. 1,32,941.05 on 12-Mar-26. Info NEFT-WIPRO LIMITED-SALARY. Available Bal Rs. 2,74,791.50.",icici,132941.05,credit,2026-03-12,Wipro,,Income,synthetic,test
+syn-0180,"INR 2,572.00 spent using ICICI Bank Card XX3443 on 01-May-26 on MYNTRA*39712. Avl Limit: INR 2,54,006.50.",icici,2572.00,debit,2026-05-01,Myntra,,Shopping,synthetic,train
+syn-0181,You have paid Rs. 708.50 to Practo via Paytm on 26-01-2026. Txn ID 993781873572,paytm,708.50,debit,2026-01-26,Practo,993781873572,Health,synthetic,test
+syn-0182,Rs 299.75 sent to swiggy@paytm via Paytm UPI on 10-07-2026. Ref 477162399720.,paytm,299.75,debit,2026-07-10,Swiggy,477162399720,Food,synthetic,correction
+syn-0183,"A/c 6875 debited INR 1,415.00 on 02-08-2026 05:39:24 by UPI/752453750816/MAHANAGAR GAS Bal INR 85,569.00 -PNB",pnb,1415.00,debit,2026-08-02,Mahanagar Gas,752453750816,Bills,synthetic,test
+syn-0184,"Received Rs.2,442.50 in your HDFC Bank A/c XX2560 on 26-09-2026 from VPA <UPI_PERSON> (UPI Ref 919340296971)",hdfc,2442.50,credit,2026-09-26,<UPI_PERSON>,919340296971,,synthetic,test
+syn-0185,ICICI Bank Acct XX384 debited for Rs 3847.00 on 11-Sep-26; CRED*20484 credited.,icici,3847.00,debit,2026-09-11,Cred,,Bills,synthetic,test
+syn-0186,Rs 20991 debited from A/c X2681 on 13-09-26 trf to CROMA Refno 445517526651 -SBI,sbi,20991.00,debit,2026-09-13,Croma,445517526651,Shopping,synthetic,train
+syn-0187,You paid ₹1525 to PVR CINEMAS on 15 Oct 2026. UPI transaction ID: 818147957764. -Google Pay,gpay,1525.00,debit,2026-10-15,PVR Cinemas,818147957764,Entertainment,synthetic,train
+syn-0188,"Your A/c no. XXXXXXX9067 is debited by Rs.4,718.05 on 24-06-26 -Transferred to Bajaj Finance. Ref No 421263178879",sbi,4718.05,debit,2026-06-24,Bajaj Finance,421263178879,Bills,synthetic,correction
+syn-0189,Dear UPI user A/C X3018 debited by 374.2 on date 08Apr26 trf to Dominos Refno 472445768121. -SBI,sbi,374.20,debit,2026-04-08,Dominos,472445768121,Food,synthetic,correction
+syn-0190,"INR 771.25 spent using ICICI Bank Card XX6273 on 01-Apr-26 on BLINKIT. Avl Limit: INR 2,55,195.99.",icici,771.25,debit,2026-04-01,Blinkit,,Groceries,synthetic,train
+syn-0191,"ICICI Bank Account XX666 credited:Rs. 2,11,601.50 on 12-Mar-26. Info NEFT-WIPRO LIMITED-SALARY. Available Bal Rs. 2,39,421.00.",icici,211601.50,credit,2026-03-12,Wipro,,Income,synthetic,train
+syn-0192,"Dear Customer, A/C X7839 credited by Rs.2,22,506.05 on 05Oct26 transfer from WIPRO LIMITED Ref No 803061716466 -SBI",sbi,222506.05,credit,2026-10-05,Wipro,803061716466,Income,synthetic,correction
+syn-0193,"Your A/c no. XXXXXXX2016 is debited by Rs.1,184.05 on 17-05-26 -Transferred to DMART. Ref No 966510446604",sbi,1184.05,debit,2026-05-17,DMart,966510446604,Groceries,synthetic,correction
+syn-0194,Aapke A/c XX6122 se Rs.1073.99 kate gaye on 19-09-26 PVR CINEMAS*14432 ko. Ref 975246934742 -HDFC Bank,hdfc,1073.99,debit,2026-09-19,PVR Cinemas,975246934742,Entertainment,synthetic,correction
+syn-0195,"ICICI Bank Account XX799 credited:Rs. 1,67,020.05 on 07-Oct-26. Info NEFT-ACME TECHNOLOGIES PVT LTD-SALARY. Available Bal Rs. 1,94,802.10.",icici,167020.05,credit,2026-10-07,Acme Tech,,Income,synthetic,train
+syn-0196,You paid ₹277.10 to ZOMATO*37583 on 19 Jun 2026. UPI transaction ID: 879391958400. -Google Pay,gpay,277.10,debit,2026-06-19,Zomato,879391958400,Food,synthetic,test
+syn-0197,"INR 597.99 debited A/c no. XX4495 23-03-26, 11:14:56 UPI/P2M/698786865217/Blue Tokai Coffee - Axis Bank",axis,597.99,debit,2026-03-23,Blue Tokai Coffee,698786865217,Food,synthetic,train
+syn-0198,Rs 800 debited from A/c XX7143 on 14-06-26 to VPA airtel@icici. -HDFC Bank,hdfc,800.00,debit,2026-06-14,Airtel,,Bills,synthetic,correction
+syn-0199,"Txn of INR 9,587.00 done on Yes Bank card ending 2702 at AMAZON on 04-01-26.",yes,9587.00,debit,2026-01-04,Amazon,,Shopping,synthetic,correction
+syn-0200,Paid ₹451.50 to MAHANAGAR GAS via PhonePe on 07-02-2026,phonepe,451.50,debit,2026-02-07,Mahanagar Gas,,Bills,synthetic,correction
+syn-0201,Sent Rs.11636.10 from Kotak Bank AC X2417 to <UPI_PERSON> on 24-01-26.UPI Ref 491153793247.,kotak,11636.10,debit,2026-01-24,<UPI_PERSON>,491153793247,,synthetic,correction
+syn-0202,Aapke A/c XX3316 se Rs.364.25 kate gaye on 15-03-26 BLINKIT ko. Ref 844309485120 -HDFC Bank,hdfc,364.25,debit,2026-03-15,Blinkit,844309485120,Groceries,synthetic,train
+syn-0203,You paid ₹1191.50 to AIRTEL on 20 Sep 2026. UPI transaction ID: 276705499207. -Google Pay,gpay,1191.50,debit,2026-09-20,Airtel,276705499207,Bills,synthetic,train
+syn-0204,"Update: INR 815.00 debited from HDFC Bank A/c XX4842 on 12-04-2026 at APOLLO PHARMACY*85498. Avl bal INR 1,33,432.00",hdfc,815.00,debit,2026-04-12,Apollo Pharmacy,,Health,synthetic,train
+syn-0205,"Dear Customer, Rs 12644.00 has been received in your ICICI Bank Acct XX904 on 06-07-26 from <UPI_PERSON>. UPI Ref 447066427753",icici,12644.00,credit,2026-07-06,<UPI_PERSON>,447066427753,,synthetic,test
+syn-0206,Dear UPI user A/C X5597 debited by 1299.7 on date 06Jun26 trf to PVR Cinemas. -SBI,sbi,1299.70,debit,2026-06-06,PVR Cinemas,,Entertainment,synthetic,correction
+syn-0207,ICICI Bank Acct XX474 debited for Rs 455.10 on 19-Apr-26; NETFLIX credited.,icici,455.10,debit,2026-04-19,Netflix,,Entertainment,synthetic,train
+syn-0208,Sent Rs.337.99 From HDFC Bank A/C *3395 To UBER*66683 On 03/05/26 Ref 854256541226 Not You? SMS BLOCK UPI to <PHONE>,hdfc,337.99,debit,2026-05-03,Uber,854256541226,Transport,synthetic,train
+syn-0209,Rs. 1094 debited from ICICI Bank Acct XX205 on 04-Jul-26; IRCTC credited. UPI:617062922738.,icici,1094.00,debit,2026-07-04,IRCTC,617062922738,Travel,synthetic,train
+syn-0210,"A/c 8898 debited INR 393.05 on 09-05-2026 11:31:50 by UPI/348709712441/JIO Bal INR 42,809.99 -PNB",pnb,393.05,debit,2026-05-09,Jio,348709712441,Bills,synthetic,train
+syn-0211,"Dear Customer, A/C X2856 credited by Rs.1,09,782.50 on 06Apr26 transfer from TATA CONSULTANCY SERVICES Ref No 495812835904 -SBI",sbi,109782.50,credit,2026-04-06,TCS,495812835904,Income,synthetic,correction
+syn-0212,"Received ₹4,040.10 from <UPI_PERSON> on 20-09-2026. UPI Ref 261371667874. -PhonePe",phonepe,4040.10,credit,2026-09-20,<UPI_PERSON>,261371667874,,synthetic,train
+syn-0213,"INR 520.00 spent using ICICI Bank Card XX6614 on 15-Mar-26 on BLUE TOKAI COFFEE. Avl Limit: INR 1,17,009.25.",icici,520.00,debit,2026-03-15,Blue Tokai Coffee,,Food,synthetic,correction
+syn-0214,"ICICI Bank Account XX714 credited:Rs. 58,155.00 on 03-Aug-26. Info NEFT-ZOHO CORPORATION PVT LTD-SALARY. Available Bal Rs. 2,76,051.99.",icici,58155.00,credit,2026-08-03,Zoho,,Income,synthetic,train
+syn-0215,"USD 30.17 spent on Card XX7246 at FLIPKART*87427 on 04-08-26. Equivalent INR 6,473.05. -HDFC Bank",hdfc,6473.05,debit,2026-08-04,Flipkart,,Shopping,synthetic,test
+syn-0216,"Txn of INR 2,398.00 done on Yes Bank card ending 1116 at BIGBASKET on 06-10-26.",yes,2398.00,debit,2026-10-06,BigBasket,,Groceries,synthetic,test
+syn-0217,INR 4439.05 credited to A/c no. XX4337 on 02-10-26 UPI/P2A/720294473622/<UPI_PERSON> -Axis Bank,axis,4439.05,credit,2026-10-02,<UPI_PERSON>,720294473622,,synthetic,train
+syn-0218,"You have paid Rs. 3,577.25 to MYNTRA*34263 via Paytm on 02-03-2026. Txn ID 352319940674",paytm,3577.25,debit,2026-03-02,Myntra,352319940674,Shopping,synthetic,correction
+syn-0219,"Rs.2,12,119.00 credited to A/c XX7075 on 30-08-26 by NEFT from TATA CONSULTANCY SERVICES. Avl bal Rs.49,756.00. -HDFC Bank",hdfc,212119.00,credit,2026-08-30,TCS,,Income,synthetic,correction
+syn-0220,"Dear Customer, your A/c X1590 has been credited with Rs.11615.75 on 23-09-26 received via UPI from <UPI_PERSON> Ref 311681786127 -SBI",sbi,11615.75,credit,2026-09-23,<UPI_PERSON>,311681786127,,synthetic,test
+syn-0221,Sent Rs.304.25 from Kotak Bank AC X6703 to bluetokai@ybl on 13-04-26.UPI Ref 115108589860.,kotak,304.25,debit,2026-04-13,Blue Tokai Coffee,115108589860,Food,synthetic,train
+syn-0222,"Spent Rs 361 Axis Bank Card no. XX5222 14-10-26 03:51:32 IST at ZEPTO*76354. Avl Limit Rs 2,67,414. -Axis Bank",axis,361.00,debit,2026-10-14,Zepto,,Groceries,synthetic,test
+syn-0223,"INR 49,698.75 debited A/c no. XX4610 15-01-26, 12:40:50 UPI/P2M/226624097694/CROMA*32886 - Axis Bank",axis,49698.75,debit,2026-01-15,Croma,226624097694,Shopping,synthetic,correction
+syn-0224,"Paid ₹1,432.00 to DMART on 25-06-2026. Txn ID T2606250748824406594835. UPI Ref 705916930041. -PhonePe",phonepe,1432.00,debit,2026-06-25,DMart,705916930041,Groceries,synthetic,correction
+syn-0225,Sent Rs.1251.00 From HDFC Bank A/C *2285 To BLINKIT On 08/05/26 Ref 782196862986 Not You? SMS BLOCK UPI to <PHONE>,hdfc,1251.00,debit,2026-05-08,Blinkit,782196862986,Groceries,synthetic,correction
+syn-0226,"Spent Rs 1151 Axis Bank Card no. XX3101 04-04-26 07:48:36 IST at APOLLO PHARMACY*49653. Avl Limit Rs 1,46,039. -Axis Bank",axis,1151.00,debit,2026-04-04,Apollo Pharmacy,,Health,synthetic,train
+syn-0227,"INR 1968.00 debited A/c no. XX6331 11-06-26, 12:37:06 UPI/P2M/111550071379/DMart SMS BLOCKUPI Cust ID to <PHONE>, if not you - Axis Bank",axis,1968.00,debit,2026-06-11,DMart,111550071379,Groceries,synthetic,test
+syn-0228,You paid ₹1346 to IRCTC on 06 Aug 2026. UPI transaction ID: 560465730784. -Google Pay,gpay,1346.00,debit,2026-08-06,IRCTC,560465730784,Travel,synthetic,train
+syn-0229,"Rs.1,15,803.25 credited to A/c XX9470 on 18-03-26 by NEFT from WIPRO LIMITED. Avl bal Rs.1,04,793.00. -HDFC Bank",hdfc,115803.25,credit,2026-03-18,Wipro,,Income,synthetic,train
+syn-0230,Sent Rs.2783.50 from Kotak Bank AC X5222 to <UPI_PERSON> on 19-02-26.UPI Ref 917975897966.,kotak,2783.50,debit,2026-02-19,<UPI_PERSON>,917975897966,,synthetic,train
+syn-0231,"Received Rs.14,408.75 in your HDFC Bank A/c XX6527 on 27-05-26 from VPA <UPI_PERSON> (UPI Ref 793481534675)",hdfc,14408.75,credit,2026-05-27,<UPI_PERSON>,793481534675,,synthetic,correction
+syn-0232,Dear UPI user A/C X1378 debited by 292.0 on date 22Jul26 trf to BLUE TOKAI COFFEE Refno 956609315906. -SBI,sbi,292.00,debit,2026-07-22,Blue Tokai Coffee,956609315906,Food,synthetic,test
+syn-0233,"Spent Rs 67 Axis Bank Card no. XX3544 28-01-26 03:16:39 IST at RAPIDO. Avl Limit Rs 2,50,085. -Axis Bank",axis,67.00,debit,2026-01-28,Rapido,,Transport,synthetic,train
+syn-0234,Rs 230.00 sent to netflix@axisbank via Paytm UPI on 02-07-2026. Ref 613146177255.,paytm,230.00,debit,2026-07-02,Netflix,613146177255,Entertainment,synthetic,train
+syn-0235,Dear UPI user A/C X3233 debited by 2208.0 on date 07Jul26 trf to DMart. -SBI,sbi,2208.00,debit,2026-07-07,DMart,,Groceries,synthetic,correction
+syn-0236,"Rs.14,969.10 credited to A/c XX7385 on 08-10-26 by VPA <UPI_PERSON> (UPI Ref 307763218450). -HDFC Bank",hdfc,14969.10,credit,2026-10-08,<UPI_PERSON>,307763218450,,synthetic,test
+syn-0237,You received ₹7901 from <UPI_PERSON> on 11 Mar 2026. UPI transaction ID: 221502886633,gpay,7901.00,credit,2026-03-11,<UPI_PERSON>,221502886633,,synthetic,train
+syn-0238,Your A/c no. XXXXXXX9165 is debited by Rs.161.75 on 16-02-26 -Transferred to OLA. Ref No 113532083439,sbi,161.75,debit,2026-02-16,Ola,113532083439,Transport,synthetic,correction
+syn-0239,"Spent Rs 466 Axis Bank Card no. XX5078 29-08-26 00:07:49 IST at BLUE TOKAI COFFEE. Avl Limit Rs 39,426. -Axis Bank",axis,466.00,debit,2026-08-29,Blue Tokai Coffee,,Food,synthetic,train
+syn-0240,"INR 1,46,465.00 credited A/c no. XX1691 17-04-26 NEFT/TATA CONSULTANCY SERVICES/SALARY -Axis Bank",axis,146465.00,credit,2026-04-17,TCS,,Income,synthetic,correction
+syn-0241,ICICI Bank Acct XX109 debited for Rs 260.00 on 08-Jan-26; Rapido credited.,icici,260.00,debit,2026-01-08,Rapido,,Transport,synthetic,train
+syn-0242,"Spent Rs 2394 Axis Bank Card no. XX6189 31-01-26 04:31:14 IST at MYNTRA. Avl Limit Rs 1,79,430. -Axis Bank",axis,2394.00,debit,2026-01-31,Myntra,,Shopping,synthetic,train
+syn-0243,"INR 290.00 debited A/c no. XX9906 06-09-2026, 06:36:11 UPI/P2M/584071272634/NETFLIX SMS BLOCKUPI Cust ID to <PHONE>, if not you - Axis Bank",axis,290.00,debit,2026-09-06,Netflix,584071272634,Entertainment,synthetic,correction
+syn-0244,"Auto-debit of Rs.1,314.99 for AIRTEL processed on 01-01-26 from A/c ending 6965. Ensure sufficient balance.",hdfc,1314.99,debit,2026-01-01,Airtel,,Bills,synthetic,train
+syn-0245,Dear UPI user A/C X1512 debited by 101.0 on date 19Feb26 trf to RAPIDO*73281 Refno 823801634922. -SBI,sbi,101.00,debit,2026-02-19,Rapido,823801634922,Transport,synthetic,test
+syn-0246,You have paid Rs. 233.00 to JIO*87235 via Paytm on 17-04-2026. Txn ID 639687334066,paytm,233.00,debit,2026-04-17,Jio,639687334066,Bills,synthetic,train
+syn-0247,"Your A/c no. XXXXXXX5075 is debited by Rs.3,325.00 on 19-02-26 -Transferred to DMART. Ref No 895003708324",sbi,3325.00,debit,2026-02-19,DMart,895003708324,Groceries,synthetic,correction
+syn-0248,ICICI Bank Acct XX714 debited for Rs 393 on 27-Mar-26; NETFLIX credited.,icici,393.00,debit,2026-03-27,Netflix,,Entertainment,synthetic,train
+syn-0249,Rs 11035 sent to <UPI_PERSON> via Paytm UPI on 20-04-2026. Ref 943424473649.,paytm,11035.00,debit,2026-04-20,<UPI_PERSON>,943424473649,,synthetic,train
+syn-0250,"Dear Customer, your A/c X3267 has been credited with Rs.1,693.50 on 12-10-26 received via UPI from <UPI_PERSON> Ref 269958778687 -SBI",sbi,1693.50,credit,2026-10-12,<UPI_PERSON>,269958778687,,synthetic,train
+syn-0251,Rs 11495 debited from A/c X2562 on 16-06-26 trf to MakeMyTrip Refno 631686475006 -SBI,sbi,11495.00,debit,2026-06-16,MakeMyTrip,631686475006,Travel,synthetic,train
+syn-0252,Paid ₹302.25 to BLUE TOKAI COFFEE on 27-04-2026. Txn ID T2604271307620794271146. UPI Ref 820470793794. -PhonePe,phonepe,302.25,debit,2026-04-27,Blue Tokai Coffee,820470793794,Food,synthetic,train
+syn-0253,Sent Rs.776.10 From HDFC Bank A/C *8796 To UBER On 24/04/26 Ref 419682729493 Not You? SMS BLOCK UPI to <PHONE>,hdfc,776.10,debit,2026-04-24,Uber,419682729493,Transport,synthetic,train
+syn-0254,"INR 460.75 spent using ICICI Bank Card XX8046 on 07-Sep-26 on BLUE TOKAI COFFEE*66774. Avl Limit: INR 2,95,232.00.",icici,460.75,debit,2026-09-07,Blue Tokai Coffee,,Food,synthetic,correction
+syn-0255,"Txn of Rs 1,272.10 done on Yes Bank card ending 4825 at BigBasket on 28-03-26.",yes,1272.10,debit,2026-03-28,BigBasket,,Groceries,synthetic,train
+syn-0256,Txn of Rs 808.50 done on Yes Bank card ending 9814 at DOMINOS on 26-02-26.,yes,808.50,debit,2026-02-26,Dominos,,Food,synthetic,train
+syn-0257,Sent Rs.1109.05 From HDFC Bank A/C *4288 To AIRTEL*82663 On 26/10/26 Ref 829740886410 Not You? SMS BLOCK UPI to <PHONE>,hdfc,1109.05,debit,2026-10-26,Airtel,829740886410,Bills,synthetic,train
+syn-0258,Dear UPI user A/C X9709 debited by 518.0 on date 17Jul26 trf to BLUE TOKAI COFFEE*87556. -SBI,sbi,518.00,debit,2026-07-17,Blue Tokai Coffee,,Food,synthetic,train
+syn-0259,"Dear Customer, A/C X6822 credited by Rs.45,062.99 on 08Sep26 transfer from ACME TECHNOLOGIES PVT LTD Ref No 917733425573 -SBI",sbi,45062.99,credit,2026-09-08,Acme Tech,917733425573,Income,synthetic,train
+syn-0260,Aapke A/c XX3502 se Rs.555 kate gaye on 12-03-26 PRACTO*4862 ko. Ref 899240993760 -HDFC Bank,hdfc,555.00,debit,2026-03-12,Practo,899240993760,Health,synthetic,correction
+syn-0261,"You received ₹10,555.05 from <UPI_PERSON> on 08 Jun 2026. UPI transaction ID: 876051336090",gpay,10555.05,credit,2026-06-08,<UPI_PERSON>,876051336090,,synthetic,train
+syn-0262,"You received ₹14,191.25 from <UPI_PERSON> on 15 Aug 2026. UPI transaction ID: 403818855227",gpay,14191.25,credit,2026-08-15,<UPI_PERSON>,403818855227,,synthetic,train
+syn-0263,Rs. 2327.75 debited from ICICI Bank Acct XX240 on 29-Aug-26; IRCTC credited. UPI:816022670001.,icici,2327.75,debit,2026-08-29,IRCTC,816022670001,Travel,synthetic,train
+syn-0264,"Rs.72,555.05 credited to A/c XX1685 on 03-02-26 by NEFT from WIPRO LIMITED. Avl bal Rs.1,08,343.00. -HDFC Bank",hdfc,72555.05,credit,2026-02-03,Wipro,,Income,synthetic,correction
+syn-0265,"Paid ₹3,288.00 to DMART via PhonePe on 03-10-2026",phonepe,3288.00,debit,2026-10-03,DMart,,Groceries,synthetic,train
+syn-0266,Received Rs 8655.05 in your Paytm Wallet from <UPI_PERSON> on 14-09-2026.,paytm,8655.05,credit,2026-09-14,<UPI_PERSON>,,,synthetic,train
+syn-0267,"INR 75,725.05 credited A/c no. XX7292 16-02-26 NEFT/ZOHO CORPORATION PVT LTD/SALARY -Axis Bank",axis,75725.05,credit,2026-02-16,Zoho,,Income,synthetic,test
+syn-0268,Txn of Rs 84.00 done on Yes Bank card ending 3155 at SPOTIFY on 03-08-26.,yes,84.00,debit,2026-08-03,Spotify,,Entertainment,synthetic,correction
+syn-0269,Paid Rs 715 to ZEPTO*66358 from Paytm Balance on 22-04-2026. UPI Ref No: 824083650158. Check balance on Paytm app.,paytm,715.00,debit,2026-04-22,Zepto,824083650158,Groceries,synthetic,train
+syn-0270,Rs 620.00 debited from A/c XX7831 on 23-10-2026 to VPA zomato@okhdfcbank (UPI Ref 765024208190). -HDFC Bank,hdfc,620.00,debit,2026-10-23,Zomato,765024208190,Food,synthetic,train
+syn-0271,Paid ₹897.50 to Zepto via PhonePe on 04-02-2026,phonepe,897.50,debit,2026-02-04,Zepto,,Groceries,synthetic,train
+syn-0272,"Dear Customer, your A/c X9514 has been credited with Rs.8964.10 on 12-06-26 received via UPI from <UPI_PERSON> Ref 676640849040 -SBI",sbi,8964.10,credit,2026-06-12,<UPI_PERSON>,676640849040,,synthetic,train
+syn-0273,"Rs 4,767.75 sent to bajajfinance@okhdfcbank via Paytm UPI on 01-08-2026. Ref 149022933417.",paytm,4767.75,debit,2026-08-01,Bajaj Finance,149022933417,Bills,synthetic,train
+syn-0274,"Auto-debit of Rs.1,221.00 for Airtel processed on 22-07-26 from A/c ending 6536. Ensure sufficient balance.",hdfc,1221.00,debit,2026-07-22,Airtel,,Bills,synthetic,correction
+syn-0275,"Rs.1,27,124.99 credited to A/c XX6169 on 31-07-26 by NEFT from ZOHO CORPORATION PVT LTD. Avl bal Rs.1,77,693.75. -HDFC Bank",hdfc,127124.99,credit,2026-07-31,Zoho,,Income,synthetic,test
+syn-0276,Rs.6858.25 credited to A/c XX6152 on 20-10-26 by VPA <UPI_PERSON> (UPI Ref 527803177133). -HDFC Bank,hdfc,6858.25,credit,2026-10-20,<UPI_PERSON>,527803177133,,synthetic,correction
+syn-0277,"Rs.4,717.50 credited to A/c XX6572 on 17-02-26 by VPA <UPI_PERSON> (UPI Ref 655956776406). -HDFC Bank",hdfc,4717.50,credit,2026-02-17,<UPI_PERSON>,655956776406,,synthetic,train
+syn-0278,INR 8591.99 credited to A/c no. XX2689 on 09-06-26 UPI/P2A/151248998668/<UPI_PERSON> -Axis Bank,axis,8591.99,credit,2026-06-09,<UPI_PERSON>,151248998668,,synthetic,train
+syn-0279,"Dear Customer, A/C X3446 credited by Rs.1,29,059.00 on 09Apr26 transfer from ACME TECHNOLOGIES PVT LTD Ref No 401878508232 -SBI",sbi,129059.00,credit,2026-04-09,Acme Tech,401878508232,Income,synthetic,train
+syn-0280,"Spent Rs 93 Axis Bank Card no. XX3131 06-05-26 17:28:03 IST at Rapido. Avl Limit Rs 1,50,513. -Axis Bank",axis,93.00,debit,2026-05-06,Rapido,,Transport,synthetic,train
+syn-0281,"You have paid Rs. 19,197.10 to CROMA via Paytm on 02-07-2026. Txn ID 466414142548",paytm,19197.10,debit,2026-07-02,Croma,466414142548,Shopping,synthetic,train
+syn-0282,Dear UPI user A/C X2070 debited by 1226.1 on date 20Jul26 trf to BLINKIT Refno 869586641435. -SBI,sbi,1226.10,debit,2026-07-20,Blinkit,869586641435,Groceries,synthetic,train
+syn-0283,Paid Rs.4565 to Amazon from Paytm Balance on 16-06-2026. UPI Ref No: 815353216607. Check balance on Paytm app.,paytm,4565.00,debit,2026-06-16,Amazon,815353216607,Shopping,synthetic,train
+syn-0284,"Dear Customer, A/C X8972 credited by Rs.86,595.10 on 18Oct26 transfer from ZOHO CORPORATION PVT LTD Ref No 477043697499 -SBI",sbi,86595.10,credit,2026-10-18,Zoho,477043697499,Income,synthetic,train
+syn-0285,"Dear Customer, Rs 12485.10 has been received in your ICICI Bank Acct XX694 on 11-09-26 from <UPI_PERSON>. UPI Ref 828619680173",icici,12485.10,credit,2026-09-11,<UPI_PERSON>,828619680173,,synthetic,correction
+syn-0286,You paid INR 555.05 to Airtel on 19 Oct 2026.,gpay,555.05,debit,2026-10-19,Airtel,,Bills,synthetic,correction
+syn-0287,You paid ₹2618 to MYNTRA on 25 May 2026. UPI transaction ID: 133782836813. -Google Pay,gpay,2618.00,debit,2026-05-25,Myntra,133782836813,Shopping,synthetic,correction
+syn-0288,"Received Rs.16,166.50 in your HDFC Bank A/c XX3359 on 28-05-26 from VPA <UPI_PERSON> (UPI Ref 240316865387)",hdfc,16166.50,credit,2026-05-28,<UPI_PERSON>,240316865387,,synthetic,train
+syn-0289,"ICICI Bank Account XX493 credited:Rs. 1,29,629.25 on 06-Aug-26. Info NEFT-INFOSYS LTD-SALARY. Available Bal Rs. 2,41,090.10.",icici,129629.25,credit,2026-08-06,Infosys,,Income,synthetic,train
+syn-0290,"Dear Customer, A/C X7038 credited by Rs.1,71,231.00 on 30Jul26 transfer from ACME TECHNOLOGIES PVT LTD Ref No 700980018172 -SBI",sbi,171231.00,credit,2026-07-30,Acme Tech,700980018172,Income,synthetic,train
+syn-0291,Rs.399.10 debited from A/c XX6628 on 30-08-2026 to VPA uber@axisbank (UPI Ref 914457495256). -HDFC Bank,hdfc,399.10,debit,2026-08-30,Uber,914457495256,Transport,synthetic,test
+syn-0292,Received ₹6185 from <UPI_PERSON> on 05-06-2026. UPI Ref 962115778912. -PhonePe,phonepe,6185.00,credit,2026-06-05,<UPI_PERSON>,962115778912,,synthetic,train
+syn-0293,Paid Rs 7914 to AMAZON*11814 from Paytm Balance on 09-03-2026. UPI Ref No: 407587509263. Check balance on Paytm app.,paytm,7914.00,debit,2026-03-09,Amazon,407587509263,Shopping,synthetic,test
+syn-0294,"Your A/c no. XXXXXXX8211 is debited by Rs.15,785.00 on 16-03-26 -Transferred to MAKEMYTRIP. Ref No 271033001271",sbi,15785.00,debit,2026-03-16,MakeMyTrip,271033001271,Travel,synthetic,correction
+syn-0295,Paid ₹212.75 to Zomato on 04-06-2026. Txn ID T2606041075580443998747. UPI Ref 922384301451. -PhonePe,phonepe,212.75,debit,2026-06-04,Zomato,922384301451,Food,synthetic,train
+syn-0296,"INR 9,927.05 debited A/c no. XX2610 30-09-26, 10:17:17 UPI/P2M/489284772533/AMAZON*51070 - Axis Bank",axis,9927.05,debit,2026-09-30,Amazon,489284772533,Shopping,synthetic,correction
+syn-0297,"ICICI Bank Account XX637 credited:Rs. 1,10,565.05 on 08-Oct-26. Info NEFT-ACME TECHNOLOGIES PVT LTD-SALARY. Available Bal Rs. 96,328.50.",icici,110565.05,credit,2026-10-08,Acme Tech,,Income,synthetic,test
+syn-0298,Rs.2711.10 debited from A/c XX4027 on 04-03-2026 to VPA <UPI_PERSON> (UPI Ref 195004578288). -HDFC Bank,hdfc,2711.10,debit,2026-03-04,<UPI_PERSON>,195004578288,,synthetic,test
+syn-0299,Sent Rs.45327.50 From HDFC Bank A/C *6450 To CRED On 15/06/26 Ref 277198911407 Not You? SMS BLOCK UPI to <PHONE>,hdfc,45327.50,debit,2026-06-15,Cred,277198911407,Bills,synthetic,correction
+syn-0300,You received ₹3724 from <UPI_PERSON> on 22 Apr 2026. UPI transaction ID: 807011601691,gpay,3724.00,credit,2026-04-22,<UPI_PERSON>,807011601691,,synthetic,train

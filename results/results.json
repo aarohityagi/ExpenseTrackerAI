@@ -1,0 +1,387 @@
+{
+  "anomaly": {
+    "category_outlier": {
+      "fn": 25,
+      "fp": 1,
+      "precision": {
+        "correct": 15,
+        "n": 16,
+        "status": "measured",
+        "value": 0.9375
+      },
+      "recall": {
+        "correct": 15,
+        "n": 40,
+        "status": "measured",
+        "value": 0.375
+      },
+      "tp": 15
+    },
+    "clean_history_false_alarms": {
+      "correct": 7,
+      "n": 700,
+      "status": "measured",
+      "value": 0.01
+    },
+    "history_transactions": 700,
+    "injected": 40,
+    "new_merchant_high": {
+      "fn": 32,
+      "fp": 3,
+      "precision": {
+        "correct": 8,
+        "n": 11,
+        "status": "measured",
+        "value": 0.7272727272727273
+      },
+      "recall": {
+        "correct": 8,
+        "n": 40,
+        "status": "measured",
+        "value": 0.2
+      },
+      "tp": 8
+    },
+    "note": "synthetic history with injected spikes (3x to 10x), seed 42; not the test split",
+    "per_transaction": {
+      "fn": 20,
+      "fp": 3,
+      "precision": {
+        "correct": 20,
+        "n": 23,
+        "status": "measured",
+        "value": 0.8695652173913043
+      },
+      "recall": {
+        "correct": 20,
+        "n": 40,
+        "status": "measured",
+        "value": 0.5
+      },
+      "tp": 20
+    },
+    "weekly_total": {
+      "fn": 12,
+      "fp": 27,
+      "precision": {
+        "correct": 24,
+        "n": 51,
+        "status": "measured",
+        "value": 0.47058823529411764
+      },
+      "recall": {
+        "correct": 24,
+        "n": 36,
+        "status": "measured",
+        "value": 0.6666666666666666
+      },
+      "tp": 24
+    }
+  },
+  "category": {
+    "after": {
+      "accuracy": {
+        "correct": 75,
+        "n": 75,
+        "status": "measured",
+        "value": 1.0
+      },
+      "accuracy_by_tier": {
+        "embedding": {
+          "correct": 0,
+          "n": 0,
+          "status": "n=0, not measured",
+          "value": null
+        },
+        "llm": {
+          "correct": 0,
+          "n": 0,
+          "status": "n=0, not measured",
+          "value": null
+        },
+        "lookup": {
+          "correct": 75,
+          "n": 75,
+          "status": "measured",
+          "value": 1.0
+        },
+        "unplaced": {
+          "correct": 0,
+          "n": 0,
+          "status": "n=0, not measured",
+          "value": null
+        }
+      },
+      "tiers": {
+        "embedding": {
+          "correct": 0,
+          "n": 75,
+          "status": "measured",
+          "value": 0.0
+        },
+        "llm": {
+          "correct": 0,
+          "n": 75,
+          "status": "measured",
+          "value": 0.0
+        },
+        "lookup": {
+          "correct": 75,
+          "n": 75,
+          "status": "measured",
+          "value": 1.0
+        },
+        "unplaced": {
+          "correct": 0,
+          "n": 75,
+          "status": "measured",
+          "value": 0.0
+        }
+      }
+    },
+    "before": {
+      "accuracy": {
+        "correct": 73,
+        "n": 75,
+        "status": "measured",
+        "value": 0.9733333333333334
+      },
+      "accuracy_by_tier": {
+        "embedding": {
+          "correct": 0,
+          "n": 0,
+          "status": "n=0, not measured",
+          "value": null
+        },
+        "llm": {
+          "correct": 0,
+          "n": 0,
+          "status": "n=0, not measured",
+          "value": null
+        },
+        "lookup": {
+          "correct": 73,
+          "n": 73,
+          "status": "measured",
+          "value": 1.0
+        },
+        "unplaced": {
+          "correct": 0,
+          "n": 2,
+          "status": "measured",
+          "value": 0.0
+        }
+      },
+      "tiers": {
+        "embedding": {
+          "correct": 0,
+          "n": 75,
+          "status": "measured",
+          "value": 0.0
+        },
+        "llm": {
+          "correct": 0,
+          "n": 75,
+          "status": "measured",
+          "value": 0.0
+        },
+        "lookup": {
+          "correct": 73,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9733333333333334
+        },
+        "unplaced": {
+          "correct": 2,
+          "n": 75,
+          "status": "measured",
+          "value": 0.02666666666666667
+        }
+      }
+    },
+    "correction_rows": 78,
+    "corrections_made": 1,
+    "llm": "off",
+    "seed_merchants": 34,
+    "test_rows": 75,
+    "tier2": "not run: sentence-transformers is not installed",
+    "train_rows": 147
+  },
+  "extraction": {
+    "hybrid": {
+      "reason": "disabled: LLM_BASE_URL and LLM_MODEL not set",
+      "status": "not run (LLM not configured)"
+    },
+    "llm_only": {
+      "reason": "disabled: LLM_BASE_URL and LLM_MODEL not set",
+      "status": "not run (LLM not configured)"
+    },
+    "regex_only": {
+      "by_source": {
+        "real": {
+          "amount": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          },
+          "date": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          },
+          "handled": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          },
+          "merchant": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          },
+          "overall": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          },
+          "txn_type": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          },
+          "upi_ref": {
+            "correct": 0,
+            "n": 0,
+            "status": "n=0, not measured",
+            "value": null
+          }
+        },
+        "synthetic": {
+          "amount": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          },
+          "date": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          },
+          "handled": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          },
+          "merchant": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          },
+          "overall": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          },
+          "txn_type": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          },
+          "upi_ref": {
+            "correct": 68,
+            "n": 75,
+            "status": "measured",
+            "value": 0.9066666666666666
+          }
+        }
+      },
+      "cost": {
+        "n": 75,
+        "note": "no API calls",
+        "status": "measured",
+        "usd": 0.0
+      },
+      "latency": {
+        "max_ms": 0.5889230000093448,
+        "mean_ms": 0.04754541333530445,
+        "median_ms": 0.0356950000082179,
+        "n": 75,
+        "status": "measured"
+      },
+      "overall": {
+        "amount": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        },
+        "date": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        },
+        "handled": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        },
+        "merchant": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        },
+        "overall": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        },
+        "txn_type": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        },
+        "upi_ref": {
+          "correct": 68,
+          "n": 75,
+          "status": "measured",
+          "value": 0.9066666666666666
+        }
+      },
+      "status": "measured"
+    }
+  },
+  "meta": {
+    "files": [
+      "synthetic.csv"
+    ],
+    "llm": {
+      "configured": false,
+      "model": null,
+      "status": "disabled: LLM_BASE_URL and LLM_MODEL not set"
+    },
+    "note": "Rows are synthetic unless the source says real. Accuracy on synthetic data is optimistic: the parsers and the generator share assumptions.",
+    "split": "test",
+    "test_rows": 75,
+    "test_rows_by_source": {
+      "real": 0,
+      "synthetic": 75
+    }
+  }
+}

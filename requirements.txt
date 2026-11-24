@@ -1,0 +1,12 @@
+pydantic==2.13.5
+httpx==0.28.1
+rapidfuzz>=3.0,<4  # not pinned: could not be installed where this was written
+numpy==2.5.3
+sentence-transformers>=3.0  # not pinned: could not be installed where this was written
+sqlalchemy>=2.0  # not pinned: could not be installed where this was written
+fastapi>=0.110  # not pinned: could not be installed where this was written
+uvicorn>=0.29  # not pinned: could not be installed where this was written
+scikit-learn==1.9.1  # optional: only the IsolationForest comparison
+pandas==3.0.5
+streamlit>=1.35  # not pinned: could not be installed where this was written
+pytest==9.1.1

@@ -1,0 +1,38 @@
+canonical,aliases,category
+Swiggy,Swiggy*,Food
+Zomato,Zomato*,Food
+Blue Tokai Coffee,Blue Tokai,Food
+Dominos,Dominos*,Food
+Uber,Uber India,Transport
+Ola,Ola Cabs,Transport
+Rapido,Rapido*,Transport
+IRCTC,IRCTC*,Travel
+MakeMyTrip,MakeMyTrip*|Make My Trip,Travel
+Amazon,Amazon*|AMZN,Shopping
+Flipkart,Flipkart*,Shopping
+Myntra,Myntra*,Shopping
+Croma,Croma*,Shopping
+BigBasket,BigBasket*|Big Basket,Groceries
+Zepto,Zepto*,Groceries
+Blinkit,Blinkit*|Grofers,Groceries
+DMart,D Mart|Avenue Supermarts,Groceries
+Airtel,Airtel*|Bharti Airtel,Bills
+Jio,Reliance Jio|Jio Prepaid|Jio Postpaid,Bills
+Tata Power,,Bills
+Mahanagar Gas,MGL,Bills
+Cred,Cred Club,Bills
+Bajaj Finance,,Bills
+Netflix,Netflix*,Entertainment
+Spotify,Spotify*,Entertainment
+BookMyShow,Book My Show|Bigtree Entertainment,Entertainment
+PVR Cinemas,PVR|PVR Inox,Entertainment
+Apollo Pharmacy,,Health
+Apollo Hospitals,,Health
+Practo,Practo*,Health
+1mg,Tata 1mg|1mg Technologies,Health
+HDFC Credit Card,,Bills
+Infosys,Infosys*,Income
+TCS,Tata Consultancy Services,Income
+Wipro,Wipro*,Income
+Zoho,Zoho Corporation,Income
+Acme Tech,Acme Technologies,Income
